@@ -31,6 +31,8 @@ Hi, I'm  **Sumaya Távora**, a  **software development student**,  at the UNIP, 
 * 👨🏽‍💻 I'm a technology buff, for this reason I'm always studying and evolving in my career.
 * 💬 Feel free to call me, I'll be very happy to help;
 * 📫 If you want, you can send an email to sumayatavora@gmail.com
+
+* 
 **Languages and Tools:** 
 
 <code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"/></code> 
