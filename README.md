@@ -1,57 +1,117 @@
 
+<h1 align="center">Hi, I'm Sumaya Távora! 👋</h1>
 
-### Hey! I'm [Sumaya Tavora!](https://sumayatavora.github.io/portifolio/)👋
-<hr>
+<h3 align="center">
+  Front-end Developer | Systems Analysis and Development | Architecture & Technology
+</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sumayatavora" alt="Sumaya Távora" /> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sumayatavora/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" />
+  </a>
+  <a href="mailto:sumayatavora@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<a href="https://www.linkedin.com/in/sumayatavora/">
-  <img align="left" alt="Sumaya Távora LinkdeIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://www.instagram.com/sumayatavora/">
-  <img align="left" alt="Mehdi's Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
-</a>
-<a href="https://www.facebook.com/sumayatavora">
-  <img align="left" alt="Sumaya Távora Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" />
-</a>
-<br/>
-<br/>
-Hi, I'm  **Sumaya Távora**, a  **software development student**,  at the UNIP, finalist for the 2016 Brasil Criativo award, with the SP Patrimônio project, i live  São Paulo.
-🚀 I have also lectured at Anhembi Morumbi in the Architecture and Urbanism course: Project "SP Patrimônio - Collaborative map of the historical heritage of São Paulo"
-<br/>
-<img align="right" alt="GIF" src="https://media.giphy.com/media/oZKuC9DJUK2yc/giphy.gif"/>
+---
 
-  
-**My personal interests:**
+## 👩‍💻 About Me
 
-* 💼 I 'm currently studying a Bachelor's Degree in Analysis and Systems Development
-* 🌱 I am currently learning continuously through courses and bootcamps;
-* 🤔 My natural interests and in the front-end area, for me design and usability is fundamental
-* 💼 I'm a freelancer, developing institutional websites; 
-* 👨🏽‍💻 I'm a technology buff, for this reason I'm always studying and evolving in my career.
-* 💬 Feel free to call me, I'll be very happy to help;
-* 📫 If you want, you can send an email to sumayatavora@gmail.com
+<p>
+I'm a Brazilian developer based in São Paulo, passionate about technology,
+design, and creating digital experiences that combine functionality,
+creativity, and usability.
+</p>
 
-* 
-**Languages and Tools:** 
+<p>
+My professional journey brings together <strong>Architecture, Design,
+and Technology</strong>. With a background in Architecture and Urbanism
+and a Bachelor's Degree in Systems Analysis and Development (2026),
+I have developed a multidisciplinary perspective on problem-solving,
+visual communication, and digital solutions.
+</p>
 
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"/></code> 
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-plain.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-plain.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg"></code>
+<p>
+I'm particularly interested in Front-end Development, building responsive
+websites, and creating intuitive interfaces.
+</p>
 
-  
-![sumayatavora github stats](https://github-readme-stats.vercel.app/api?username=sumayatavora&count_private=true&show_icons=true&theme=graywhite&icon_color=268bd2&title_color=268bd2)
+## 🎓 Education
 
-Baseado em [CallmeMehdi](https://github.com/CallmeMehdi)
+- **Systems Analysis and Development** — UNIP (2026)
+- **Architecture and Urbanism** — Universidade Anhembi Morumbi
+
+## 🏛️ Featured Project
+
+### SP Patrimônio
+
+Collaborative map of São Paulo's historical heritage.
+
+A project focused on mapping and documenting the city's historical heritage.
+It was a finalist for the **2016 Brasil Criativo Award**.
+
+I also presented the project at Universidade Anhembi Morumbi as part of
+the Architecture and Urbanism course.
+
+## 🚀 Technologies & Tools
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php" />
+</p>
+
+### Frameworks & Libraries
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,bootstrap,sass,nodejs" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://img.shields.io/badge/SQL_Server-Database-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" />
+</p>
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+</p>
+
+## 🌱 Currently Exploring
+
+- Front-end Development
+- React and modern JavaScript
+- Responsive Web Design
+- Software Development best practices
+- Database management and SQL
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=sumayatavora&show_icons=true&theme=graywhite&hide_border=true"
+    alt="Sumaya's GitHub Stats"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumayatavora&layout=compact&theme=graywhite&hide_border=true"
+    alt="Most Used Languages"
+  />
+</p>
+
+---
+
+<h3 align="center">
+  "Combining creativity, architecture, and technology to build meaningful digital experiences." ✨
+</h3>
+
+<p align="center">
+  <a href="https://github.com/sumayatavora">
+    <img src="https://img.shields.io/badge/GitHub-sumayatavora-181717?style=flat&logo=github" />
+  </a>
+</p>
