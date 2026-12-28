@@ -40,7 +40,7 @@ websites, and creating intuitive interfaces.
 ## 🎓 Education
 
 - **Systems Analysis and Development** — UNIP (2026)
-- **Architecture and Urbanism** — Universidade Anhembi Morumbi
+- **Architecture and Urbanism** — Universidade Anhembi Morumbi (2015)
 
 ## 🏛️ Featured Project
 
